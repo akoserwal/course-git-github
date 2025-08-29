@@ -1,0 +1,41 @@
+# Python Calculator - Requirements File
+# Dependencies for the Git & GitHub course calculator project
+
+# Testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Code quality tools
+black>=23.0.0
+flake8>=6.0.0
+isort>=5.12.0
+mypy>=1.0.0
+
+# Documentation
+sphinx>=6.0.0
+sphinx-rtd-theme>=1.2.0
+
+# Development tools
+pre-commit>=3.0.0
+bandit>=1.7.0
+
+# Optional: GUI development (for future extensions)
+# tkinter is included with Python, but listed for completeness
+# PyQt5>=5.15.0  # Uncomment if using PyQt
+# Kivy>=2.1.0    # Uncomment if using Kivy
+
+# Optional: Web interface (for future extensions)
+# flask>=2.3.0   # Uncomment if building web interface
+# fastapi>=0.95.0  # Uncomment if building API
+
+# Optional: Data visualization (for graphing calculator features)
+# matplotlib>=3.7.0  # Uncomment if adding plotting features
+# numpy>=1.24.0      # Uncomment if adding advanced math
+
+# Optional: Configuration management
+# pyyaml>=6.0       # Uncomment if using YAML config files
+# configparser      # Built-in, listed for reference
+
+# Development dependencies (install with: pip install -r requirements-dev.txt)
+# See requirements-dev.txt for additional development tools
